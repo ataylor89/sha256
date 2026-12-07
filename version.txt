@@ -1,0 +1,1 @@
+The current and latest version of sha256 is 1.0.0
